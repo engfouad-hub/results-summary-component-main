@@ -1,0 +1,170 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ecf2ff;
+    height: 100vh;
+    font-family: 'Hanken Grotesk';
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+main {
+    border: 1px solid white;
+    border-radius: 20px 20px 20px 20px;
+    background-color: white;
+    margin: auto;
+    max-width: 600px;
+    display: flex;
+    justify-content: center;
+}
+
+#result {
+    background: #5f50eb;
+    background: linear-gradient(180deg, rgba(95, 80, 235, 1) 0%, rgba(17, 39, 240, 1) 100%, rgba(27, 23, 235, 1) 100%, rgba(4, 0, 255, 1) 96%, rgba(22, 19, 235, 1) 100%, rgba(4, 0, 255, 1) 100%, rgba(11, 7, 245, 1) 100%, rgba(20, 17, 240, 1) 100%, rgba(16, 7, 244, 1) 100%, rgba(16, 9, 234, 1) 100%, rgba(15, 11, 222, 1) 100%, rgba(63, 12, 232, 1) 75%);background: linear-gradient(172deg, rgba(103, 67, 255, 1) 25%, rgba(102, 68, 254, 1) 0%, rgba(88, 79, 235, 1) 42%, rgba(85, 82, 230, 1) 84%, rgba(85, 82, 230, 1) 92%, rgba(85, 82, 230, 1) 96%, rgba(85, 82, 230, 1) 100%, rgba(85, 82, 230, 1) 100%, rgba(85, 82, 230, 1) 100%, rgba(85, 82, 230, 1) 100%);
+    border: 1px solid #5f50eb;
+    border-radius: 20px 20px 20px 20px;
+    padding: 20px;
+    color: white;
+    max-width: 300px;
+    text-align: center;
+}
+
+#score {
+    max-width: 180px;
+    max-height: 500px;
+    border: 1px solid #4835EF;
+    border-radius: 200px 200px 200px 200px;
+    margin: auto;
+    background: #4835EF;
+    background: radial-gradient(circle, rgba(72, 53, 239, 1) 21%, rgba(75, 36, 204, 1) 100%, rgba(0, 0, 0, 1) 93%, rgba(85, 82, 230, 1) 100%, rgba(85, 82, 230, 1) 82%, rgba(85, 82, 230, 1) 41%, rgba(85, 82, 230, 1) 56%, rgba(85, 82, 230, 1) 73%, rgba(85, 82, 230, 1) 15%, rgba(85, 82, 230, 1) 66%);
+}
+
+#result h1, .pour{
+    opacity: 0.6;
+}
+
+img {
+    max-width: 20px;
+    max-height: 20px;
+}
+#summary{
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 0 10px 10px 0;
+    margin: auto;
+    padding: 10px;
+}
+
+#summary h1 {
+    margin: 0;
+    margin-bottom: 10px;
+    opacity: 0.7;
+}
+
+figure {
+    margin: 0;
+    display: flex;
+    justify-content: flex-start;
+}
+figcaption {
+    margin: auto;
+    display: flex;
+    gap: 80px;
+}
+figcaption p {
+    margin: 0;
+}
+#memory,#reaction,#verbal,#visual {
+    border: 1px solid white;
+    border-radius: 10px 10px 10px 10px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+#reaction{
+    background-color: #fff6f7;
+}
+#memory {
+    background-color: #fffaf4;
+}
+
+#verbal{
+    background-color: #f2fdf9;
+}
+
+#visual {
+    background-color: #f4f4fe;
+}
+
+input {
+    border: 1px solid #303b59;
+    border-radius: 20px 20px 20px 20px;
+    background-color: #303b59;
+    color: white;
+    padding: 10px;
+    font-size: medium;
+    font-weight: bold;
+    width: 250px;
+}
+
+@font-face {
+  font-family: 'Hanken Grotesk';
+  src: url('HankenGrotesk-Bold.ttf');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Hanken Grotesk';
+  src: url('HankenGrotesk-ExtraBold.ttf');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Hanken Grotesk';
+  src: url('HankenGrotesk-Medium.ttf');
+  font-weight: 500;
+  font-style: normal;
+}
+
+#rec {
+    color: #d5959b;
+}
+
+#mem {
+    color: #e4c276;
+}
+
+#ver {
+    color: #67c1ab;
+}
+
+#vis {
+    color: #5e64c2;
+}
+
+#score h2 {
+    font-weight: bold;
+    font-size:100px;
+    text-align: center;
+    margin: 0;
+}
+
+#score p {
+    margin: 0;
+    margin-bottom: 20px;
+}
+.attribution { 
+    font-size: 0.6875rem; 
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%); 
+    text-decoration: none;
+    font-weight: bold;
+}
